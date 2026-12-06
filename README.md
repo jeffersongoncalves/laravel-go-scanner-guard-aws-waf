@@ -2,6 +2,10 @@
 
 # Laravel Go Scanner Guard AWS WAF
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-scanner-guard-aws-waf?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-aws-waf/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-scanner-guard-aws-waf/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-scanner-guard-aws-waf/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-scanner-guard-aws-waf?style=flat-square)](LICENSE.md)
+
 
 AWS WAF denylist sink for [laravel-go-scanner-guard](https://github.com/jeffersongoncalves/laravel-go-scanner-guard). Keeps two AWS WAF **IP sets** (IPv4 and IPv6) in sync with your bans and `IPBlocklist`, so a web ACL rule blocks them at CloudFront, an Application Load Balancer or API Gateway: banned scanners never reach your servers.
 
