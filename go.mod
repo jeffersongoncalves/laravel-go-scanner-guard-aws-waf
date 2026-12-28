@@ -6,8 +6,8 @@ require (
 	github.com/aws/aws-sdk-go-v2 v1.49.1
 	github.com/aws/aws-sdk-go-v2/config v1.33.30
 	github.com/aws/aws-sdk-go-v2/service/wafv2 v1.90.0
-	github.com/jeffersongoncalves/laravel-go-scanner-guard v0.3.0
-	go.laravel.com v0.3.0
+	github.com/jeffersongoncalves/laravel-go-scanner-guard v0.3.1-0.20261228012608-702140f97dd2
+	go.laravel.com v0.7.0
 )
 
 require (
@@ -26,17 +26,17 @@ require (
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.16 // indirect
-	github.com/gertd/go-pluralize v0.2.1 // indirect
 	github.com/go-logr/logr v1.4.4 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/grpc-ecosystem/grpc-gateway/v2 v2.30.0 // indirect
-	github.com/jeffersongoncalves/laravel-go-ip-reputation v0.1.0 // indirect
-	github.com/jeffersongoncalves/laravel-go-visitor-fingerprint v0.1.0 // indirect
+	github.com/jeffersongoncalves/laravel-go-ip-reputation v0.1.1-0.20261228010959-116b91cf2111 // indirect
+	github.com/jeffersongoncalves/laravel-go-visitor-fingerprint v0.1.1-0.20261228011851-f90f10dcf21d // indirect
 	github.com/joho/godotenv v1.5.1 // indirect
 	github.com/redis/go-redis/v9 v9.23.0 // indirect
 	github.com/rs/cors v1.11.1 // indirect
+	github.com/skip2/go-qrcode v0.0.0-20200617195104-da1b6568686e // indirect
 	go.opentelemetry.io/auto/sdk v1.2.1 // indirect
 	go.opentelemetry.io/otel v1.47.0 // indirect
 	go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.47.0 // indirect
